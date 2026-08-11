@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "gravitychanger",
+  "version": "${version}",
+
+  "name": "GravityChanger Continued",
+  "description": "A maintained GravityChanger fork with respawn and liquid interaction fixes",
+  "contact": {
+    "issues": "https://github.com/S3NPA1W/gravitychanger-continued/issues",
+    "sources": "https://github.com/S3NPA1W/gravitychanger-continued"
+  },
+  "authors": [
+    "Gaider10",
+    "S3NPA1W"
+  ],
+  "license": "MIT",
+  "icon": "assets/gravitychanger/icon.png",
+  
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "me.andrew.gravitychanger.GravityChangerMod"
+    ],
+    "client": [
+      "me.andrew.gravitychanger.ClientInit"
+    ],
+    "modmenu": [
+      "me.andrew.gravitychanger.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "gravitychanger.mixins.json"
+  ],
+
+  "depends": {
+    "fabricloader": ">=0.11.3",
+    "fabric": "*",
+    "minecraft": "1.18.2",
+    "java": ">=17",
+    "cloth-config2": "*"
+  }
+}
